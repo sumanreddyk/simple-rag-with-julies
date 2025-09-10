@@ -1,0 +1,6 @@
+This is a test document.
+Langchain is a framework for developing applications powered by language models.
+LlamaIndex is a data framework for LLM applications to ingest, structure, and access private or domain-specific data.
+Pydantic is a data validation and settings management using python type annotations.
+Ollama is a tool for running large language models locally.
+Langfuse is an open source tracing and analytics for LLM applications.
